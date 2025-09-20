@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Page</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --background: 0 0% 100%;
+            --foreground: 222.2 84% 4.9%;
+            --primary: 222.2 47.4% 11.2%;
+            --primary-foreground: 210 40% 98%;
+            --border: 214.3 31.8% 91.4%;
+            --radius: 0.5rem;
+        }
+    </style>
+</head>
+<body class="bg-white p-8">
+    <h1 class="text-4xl font-bold text-center mb-8">React + Vite + shadcn/ui Test</h1>
+
+    <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white border border-gray-200 rounded-lg shadow-sm p-6">
+            <h2 class="text-2xl font-semibold mb-2">Component Test</h2>
+            <p class="text-gray-600 mb-4">Testing shadcn/ui styling without React components</p>
+            <div class="space-y-3">
+                <button class="inline-flex items-center justify-center rounded-md text-sm font-medium bg-gray-900 text-white hover:bg-gray-800 h-10 px-4 py-2">Primary Button</button>
+                <button class="inline-flex items-center justify-center rounded-md text-sm font-medium border border-gray-300 bg-white hover:bg-gray-50 h-10 px-4 py-2 ml-2">Secondary Button</button>
+            </div>
+        </div>
+
+        <div class="bg-white border border-gray-200 rounded-lg shadow-sm p-6">
+            <h2 class="text-2xl font-semibold mb-2">Styling Test</h2>
+            <p class="text-gray-600 mb-4">Tailwind CSS classes should be working</p>
+            <div class="space-y-2">
+                <div class="w-4 h-4 bg-green-500 rounded-full inline-block mr-2"></div>
+                <span class="text-sm">Tailwind CSS loaded</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
